@@ -1,7 +1,7 @@
 {
   "name": "projeto8-larissaramos2010",
   "version": "1.0.0",
-  "description": "",
+  "description": "O sistema de orcamentos da **Ferragem** entrou em uso — e o primeiro problema sério apareceu na primeira semana.",
   "main": "index.js",
   "scripts": {
     "test": "jest"
@@ -12,5 +12,8 @@
   "type": "commonjs",
   "devDependencies": {
     "jest": "^30.5.2"
+  },
+  "directories": {
+    "test": "test"
   }
 }
